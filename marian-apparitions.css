@@ -1,0 +1,50 @@
+
+.hero-title-marian {
+    text-align: center;
+}
+
+
+/*Our lady of guadalupe container img*/
+/*Our lady of lourdes container img*/
+
+.guadalupe-container-img, .lourdes-container-img, 
+.fatima-container-img, .la-salette-container-img,
+.knock-contianer-img, .pontmain-container-img,
+.beauraing-container-img, .banneux-container-img,
+.amsterdam-container-img, .miraculous-medal-container-img,
+.kibeho-container-img, .akita-container-img,
+.good-success-container-img {
+    padding: 2rem 0;
+}
+
+.guadalupe-container, .lourdes-container,
+.fatima-container, .la-salette-container,
+.knock-container, .pontmain-container,
+.beauraing-container, .banneux-container,
+.amsterdam-container, .miraculous-medal-container,
+.kibeho-container, .akita-container,
+.good-success-container {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    
+}
+
+.guadalupe-container-img img, 
+.lourdes-container-img img,
+.fatima-container-img img,
+.la-salette-container-img img,
+.knock-container-img img,
+.pontmain-container-img img,
+.beauraing-container-img img,
+.banneux-container-img img,
+.amsterdam-container-img img,
+.miraculous-medal-container-img img,
+.kibeho-container-img img,
+.akita-container-img img, 
+.good-success-container-img img {
+    height: 500px;
+}
+
+
+

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charet="UTF-8" />
+        <meta http-equiv="x-UA-Compatible" content="IE-edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Catholic Church Website Resources</title>
+
+        <!--Link to external CSS-->
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="stylesheet" href="styles-media-query.css" />
+        <link rel="stylesheet" href="mass-confession.css" />
+        <!--Favicon-->
+        <link rel="icon" href="favicon.ico" />
+        <!--JS LINK-->
+        <script src="hamburger-nav.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav class="desktop-nav">
+                 <div class="logo">
+                    <img src="./assets/catholiclogo.png" alt="">
+                 </div>
+                <ul class="desktop-nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="catholic-teaching.html">Catholic Teaching</a></li>
+                    <li><a href="marian-apparitions.html">Marian Apparitions</a></li>
+                    <li><a href="eucharistic-miracles.html">Eucharistic Miracles</a></li>
+                    <li><a href="apologetics.html">Apologetics</a></li>
+                    <li><a href="church-history.html">Church History</a></li>
+                    <li><a href="prayers-and-devotion.html">Prayers & Devotions</a></li>
+                          <li class="dropdown">
+                    <a href="sources-church-docs.html">Resources</a>
+                       <ul class="dropdown-menu">
+                        <li><a href="mass-confession.html">Mass & Confession</a></li>
+                        <li><a href="rcia.html">How to Become Catholic (RCIA)</a></li>
+                        <li><a href="sources-church-docs.html">Sources & Church Documents</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="about.html">About / Disclaimer</a></li>
+                </ul>
+            </nav>
+
+
+ <nav id="hamburger-nav">
+                <div class="hamburger-container">
+                    <div class="hamburger-menu">
+                        <div class="hamburger-logo">
+                            <img src="assets/catholiclogo.png" alt="Company Website Logo">
+                        </div>
+                        <div class="hamburger-icon" onclick="toggleMenu()">
+                            <span></span>
+                            <span></span>
+                            <span class="short-span"></span>
+                        </div>
+                        <div class="hamburger-menu-links">
+                           
+                <ul>
+                    <li><a href="index.html" onclick="toggleMenu()" class="active">Home</a></li>
+                    <li><a href="catholic-teaching.html" onclick="toggleMenu()">Catholic Teaching</a></li>
+                    <li><a href="marian-apparitions.html" onclick="toggleMenu()">Marian Apparitions</a></li>
+                    <li><a href="eucharistic-miracles.html" onclick="toggleMenu()">Eucharistic Miracles</a></li>
+                    <li><a href="apologetics.html" onclick="toggleMenu()">Apologetics</a></li>
+                    <li><a href="church-history.html" onclick="toggleMenu()">Church History</a></li>
+                    <li><a href="prayers-and-devotion.html" onclick="toggleMenu()">Prayers & Devotions</a></li>
+                    <li class="hamburger-dropdown">
+                        <a href="javascript:void(0)" onclick="toggleSubmenu(this)">Resources</a>
+                            <ul class="hamburger-dropdown-menu">
+                                <li><a href="mass-confession.html" onclick="toggleMenu()">Mass & Confession</a></li>
+                                <li><a href="rcia.html" onclick="toggleMenu()">How to Become Catholic (RCIA)</a></li>
+                                <li><a href="sources-church-docs.html" onclick="toggleMenu()">Sources & Church Documents</a></li>
+                            </ul>
+                    </li>
+                    <li><a href="about.html" onclick="toggleMenu()">About / Disclaimer</a></li>
+                </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+        </header>
+        <main>
+
+            <section class="main-container">
+
+    <div class="sub-main-container">
+
+        <!-- HERO SECTION -->
+        <div class="section-container hero-section">
+            <h1>Catholic Faith. Clearly Explained.</h1>
+            <p>Founded by Christ • Preserved by Tradition • Guided by the Holy Spirit</p>
+            <p>
+                A comprehensive Catholic resource dedicated to teaching, defending, and preserving the faith 
+                handed down from the Apostles—unchanged for over two thousand years.
+            </p>
+            <blockquote>
+                “Stand firm and hold fast to the traditions you were taught, either by word of mouth or by letter.”
+                <span>— 2 Thessalonians 2:15</span>
+            </blockquote>
+            <div class="hero-actions">
+                <button>Explore Catholic Teaching</button>
+                <button>Discover Church History</button>
+            </div>
+
+            <div class="hero-img-container">
+                <img src="index-assets/index-1-img.jpg" alt="Jerusalem Holy Sepulchre dome Image">
+            </div>
+        </div>
+
+        <!-- MISSION STATEMENT -->
+        <div class="section-container mission-statement">
+            <h2>Why This Site Exists</h2>
+            <p>
+                This website exists to present the Catholic faith as it has always been believed, taught, and lived—rooted in 
+                <strong>Sacred Scripture</strong>, <strong>Sacred Tradition</strong>, and the <strong>Magisterium of the Catholic Church</strong>.
+            </p>
+            <p>
+                In an age of confusion, division, and misinformation, this site aims to offer clarity, continuity, and truth—faithfully and without compromise.
+            </p>
+            <p>
+                This is not a platform for personal opinions or modern reinterpretations, but a resource grounded in the historic and apostolic Catholic faith.
+            </p>
+        </div>
+
+        <!-- WHAT YOU WILL FIND -->
+        <div class="section-container resources-overview">
+            <h2>Catholic Resources, Faithfully Presented</h2>
+
+            <div class="resource-topic">
+                <h3>Catholic Teaching</h3>
+                <p>Clear explanations of what the Church teaches on faith, morals, and salvation—and why those teachings matter.</p>
+            </div>
+
+            <div class="resource-topic">
+                <h3>Church History</h3>
+                <p>From Christ and the Apostles to the modern Church, tracing an unbroken historical and sacramental continuity.</p>
+            </div>
+
+            <div class="resource-topic">
+                <h3>Marian Apparitions</h3>
+                <p>Carefully examined and Church-approved apparitions, understood within authentic Catholic doctrine.</p>
+            </div>
+
+            <div class="resource-topic">
+                <h3>Eucharistic Miracles</h3>
+                <p>Historical and scientific evidence that points to the Real Presence of Christ in the Eucharist.</p>
+            </div>
+
+            <div class="resource-topic">
+                <h3>Apologetics</h3>
+                <p>Reasoned and charitable responses to common questions and objections about the Catholic faith.</p>
+            </div>
+
+            <div class="resource-topic">
+                <h3>Prayers & Devotions</h3>
+                <p>Traditional Catholic prayers and devotions that nourish spiritual life and holiness.</p>
+            </div>
+
+            <div class="resource-topic">
+                <h3>Sources & Church Documents</h3>
+                <p>Primary texts from Councils, Popes, Church Fathers, and the Catechism—so readers can consult original sources.</p>
+            </div>
+        </div>
+
+        <!-- CATHOLIC CHURCH IN HISTORY -->
+        <div class="section-container church-history">
+            <h2>One Church Through All Ages</h2>
+            <p>
+                The Catholic Church is not one denomination among many. She is the same Church founded by Jesus Christ, guided by the Holy Spirit, 
+                and preserved through apostolic succession.
+            </p>
+            <p>
+                For over fifteen centuries, there was no separate Protestant Christianity. The canon of Scripture, the Creeds, the Sacraments, 
+                and the structure of the Church were all preserved and defined within the Catholic Church before later divisions arose.
+            </p>
+            <p>
+                This site presents history as it actually occurred—documented, dated, and verifiable.
+            </p>
+        </div>
+
+        <!-- FOR SEEKERS -->
+        <div class="section-container seekers">
+            <h2>A Place to Learn Without Fear</h2>
+            <p>Whether you are:</p>
+            <ul>
+                <li>Catholic and seeking deeper understanding</li>
+                <li>Returning to the faith</li>
+                <li>Exploring Christianity for the first time</li>
+            </ul>
+            <p>
+                You are welcome here. The Catholic faith invites reason, encourages questions, and does not fear historical or theological inquiry.
+            </p>
+            <blockquote>
+                Truth is not discovered by opinion, but received and understood.
+            </blockquote>
+        </div>
+
+        <!-- WHY TRUST -->
+        <div class="section-container why-trust">
+            <h2>Faithful • Historical • Documented</h2>
+            <ul>
+                <li>Rooted in Scripture and Apostolic Tradition</li>
+                <li>Aligned with official Church teaching</li>
+                <li>Supported by historical documents and councils</li>
+                <li>Presented with clarity, reverence, and honesty</li>
+            </ul>
+            <p>This site seeks fidelity, not novelty.</p>
+        </div>
+
+        <!-- PRAYERFUL INVITATION -->
+        <div class="section-container prayer-invitation">
+            <h2>A Prayerful Invitation</h2>
+            <blockquote>
+                Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love.
+            </blockquote>
+            <p>
+                May all who visit this site be led into truth, unity, and deeper communion with Christ and His Church.
+            </p>
+        </div>
+
+        <!-- FOOTER / DISCLAIMER -->
+        <div class="section-container footer-disclaimer">
+            <p>
+                This website is an independent Catholic resource created for educational and spiritual purposes. 
+                All content is intended to reflect the teachings of the Roman Catholic Church in fidelity to Scripture, Tradition, and the Magisterium.
+            </p>
+        </div>
+
+    </div> <!-- end sub-main-container -->
+
+</section> <!-- end main-container -->
+
+
+            
+        </main>
+    </body>
+
+    <footer>
+
+    </footer>
+</html>

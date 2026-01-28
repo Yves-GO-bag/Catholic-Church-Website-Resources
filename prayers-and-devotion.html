@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charet="UTF-8" />
+        <meta http-equiv="x-UA-Compatible" content="IE-edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Catholic Church Website Resources</title>
+
+        <!--Link to external CSS-->
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="stylesheet" href="apologetics.css" />
+        <link rel="stylesheet" href="prayers-devotion.css">
+        <link rel="stylesheet" href="prayers-devotion-media-query.css" />
+        <link rel="stylesheet" href="mass-confession.css" />
+
+        <!--Favicon-->
+        <link rel="icon" href="favicon.ico" />
+
+        <!--JS LINKS-->
+        <script src="hamburger-nav.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav class="desktop-nav">
+                 <div class="logo">
+                    <img src="./assets/catholiclogo.png" alt="">
+                 </div>
+                <ul class="desktop-nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catholic-teaching.html">Catholic Teaching</a></li>
+                    <li><a href="marian-apparitions.html">Marian Apparitions</a></li>
+                    <li><a href="eucharistic-miracles.html">Eucharistic Miracles</a></li>
+                    <li><a href="apologetics.html">Apologetics</a></li>
+                    <li><a href="church-history.html">Church History</a></li>
+                    <li><a href="prayers-and-devotion.html" class="active">Prayers & Devotions</a></li>
+                    <li class="dropdown">
+                      <a href="sources-church-docs.html">Resources</a>
+                        <ul class="dropdown-menu">
+                         <li><a href="mass-confession.html">Mass & Confession</a></li>
+                          <li><a href="rcia.html">How to Become Catholic (RCIA)</a></li>
+                         <li><a href="sources-church-docs.html">Sources & Church Documents</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About / Disclaimer</a></li>
+                </ul>
+            </nav>
+
+            <nav id="hamburger-nav">
+                <div class="hamburger-container">
+                    <div class="hamburger-menu">
+                        <div class="hamburger-logo">
+                            <img src="assets/catholiclogo.png" alt="Company Website Logo">
+                        </div>
+                        <div class="hamburger-icon" onclick="toggleMenu()">
+                            <span></span>
+                            <span></span>
+                            <span class="short-span"></span>
+                        </div>
+                        <div class="hamburger-menu-links">
+                           
+                <ul>
+                    <li><a href="index.html" onclick="toggleMenu()" class="active">Home</a></li>
+                    <li><a href="catholic-teaching.html" onclick="toggleMenu()">Catholic Teaching</a></li>
+                    <li><a href="marian-apparitions.html" onclick="toggleMenu()">Marian Apparitions</a></li>
+                    <li><a href="eucharistic-miracles.html" onclick="toggleMenu()">Eucharistic Miracles</a></li>
+                    <li><a href="apologetics.html" onclick="toggleMenu()">Apologetics</a></li>
+                    <li><a href="church-history.html" onclick="toggleMenu()">Church History</a></li>
+                    <li><a href="prayers-and-devotion.html" onclick="toggleMenu()">Prayers & Devotions</a></li>
+                    <li class="hamburger-dropdown">
+                        <a href="javascript:void(0)" onclick="toggleSubmenu(this)">Resources</a>
+                            <ul class="hamburger-dropdown-menu">
+                                <li><a href="mass-confession.html" onclick="toggleMenu()">Mass & Confession</a></li>
+                                <li><a href="rcia.html" onclick="toggleMenu()">How to Become Catholic (RCIA)</a></li>
+                                <li><a href="sources-church-docs.html" onclick="toggleMenu()">Sources & Church Documents</a></li>
+                            </ul>
+                    </li>
+                    <li><a href="about.html" onclick="toggleMenu()">About / Disclaimer</a></li>
+                </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+        </header>
+
+        <main>
+          <section id="prayers-devotions" class="catholic-prayers-section main-container">
+
+            <div class="sub-main-container">
+  <header class="section-header">
+    <h1>Catholic Prayers and Devotions</h1>
+  </header>
+
+  <div class="section-block introduction">
+    <p>
+      Prayer is the heart of Catholic life. Catholics use prayer to praise God, ask for guidance, seek forgiveness, and intercede for others. Devotions, such as the Rosary, provide a structured way to meditate on the life of Christ and the saints.
+    </p>
+    <p>
+      This page contains the most common Catholic prayers, their Latin versions, and instructions on the Rosary, including daily meditations.
+    </p>
+  </div>
+
+  <!-- Section 1: Basic Catholic Prayers -->
+  <div class="section-block basic-prayers section-container">
+    <h2>Basic Catholic Prayers</h2>
+
+    <!-- Our Father -->
+    <div class="sub-block our-father section-container">
+      <h3>Our Father (Pater Noster)</h3>
+      <p>
+        The prayer Jesus taught His disciples to pray. It is central to Catholic devotion.
+      </p>
+      <p><strong>English:</strong></p>
+      <blockquote>
+        Our Father, who art in heaven, hallowed be thy name. Thy kingdom come, thy will be done, on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us. And lead us not into temptation, but deliver us from evil. Amen.
+      </blockquote>
+      <p><strong>Latin:</strong></p>
+      <blockquote>
+        Pater noster, qui es in caelis, sanctificetur nomen tuum. Adveniat regnum tuum. Fiat voluntas tua, sicut in caelo et in terra. Panem nostrum quotidianum da nobis hodie, et dimitte nobis debita nostra sicut et nos dimittimus debitoribus nostris. Et ne nos inducas in tentationem, sed libera nos a malo. Amen.
+      </blockquote>
+    </div>
+
+    <!-- Hail Mary -->
+    <div class="sub-block hail-mary section-container">
+      <h3>Hail Mary (Ave Maria)</h3>
+      <p>
+        Honors the Blessed Virgin Mary and asks for her intercession.
+      </p>
+      <p><strong>English:</strong></p>
+      <blockquote>
+        Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.
+      </blockquote>
+      <p><strong>Latin:</strong></p>
+      <blockquote>
+        Ave Maria, gratia plena, Dominus tecum. Benedicta tu in mulieribus, et benedictus fructus ventris tui, Iesus. Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostrae. Amen.
+      </blockquote>
+    </div>
+
+    <!-- Glory Be -->
+    <div class="sub-block glory-be section-container">
+      <h3>Glory Be (Gloria Patri)</h3>
+      <p>
+        A short doxology praising the Holy Trinity.
+      </p>
+      <p><strong>English:</strong></p>
+      <blockquote>
+        Glory be to the Father, and to the Son, and to the Holy Spirit, as it was in the beginning, is now, and ever shall be, world without end. Amen.
+      </blockquote>
+      <p><strong>Latin:</strong></p>
+      <blockquote>
+        Gloria Patri, et Filio, et Spiritui Sancto. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.
+      </blockquote>
+    </div>
+
+    <!-- Apostles' Creed -->
+    <div class="sub-block apostles-creed section-container">
+      <h3>Apostles' Creed (Symbolum Apostolorum)</h3>
+      <p>
+        The ancient summary of Christian faith, professed in many devotions and the Rosary.
+      </p>
+      <p><strong>English:</strong></p>
+      <blockquote>
+        I believe in God, the Father Almighty, Creator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died, and was buried. He descended into hell; on the third day He rose again from the dead; He ascended into heaven, and is seated at the right hand of God the Father Almighty; from there He will come to judge
+        the living and the dead. I believe in the Holy Spirit, the holy Catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and life everlasting. Amen.
+      </blockquote>
+      <p><strong>Latin:</strong></p>
+      <blockquote>
+        Credo in Deum Patrem omnipotentem, Creatorem caeli et terrae. Et in Iesum Christum, Filium eius unicum, Dominum nostrum, qui conceptus est de Spiritu Sancto, natus ex Maria Virgine, passus sub Pontio Pilato, crucifixus, mortuus, et sepultus; descendit ad inferos; tertia die resurrexit a mortuis; ascendit ad caelos, sedet ad dexteram Dei Patris omnipotentis; inde venturus est iudicare vivos et mortuos. Credo in Spiritum Sanctum, sanctam Ecclesiam Catholicam, sanctorum communionem, remissionem peccatorum, carnis resurrectionem, vitam aeternam. Amen.
+      </blockquote>
+    </div>
+  </div>
+
+  <!-- Section 2: Other Common Catholic Prayers -->
+  <div class="section-block other-prayers section-container">
+    <h2>Other Common Catholic Prayers</h2>
+
+    <!-- Angelus -->
+    <div class="sub-block angelus section-container">
+      <h3>Angelus</h3>
+      <p>Traditionally prayed at 6am, 12pm, and 6pm in honor of the Incarnation.</p>
+      <p><strong>English:</strong></p>
+      <blockquote>
+        The Angel of the Lord declared to Mary: And she conceived of the Holy Spirit.  
+        Hail Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.  
+        Behold the handmaid of the Lord: Be it done unto me according to thy word.  
+        Hail Mary…  
+        And the Word was made flesh: And dwelt among us.  
+        Hail Mary…  
+        Pray for us, O Holy Mother of God, that we may be made worthy of the promises of Christ.  
+        Let us pray: Pour forth, we beseech Thee, O Lord, Thy grace into our hearts; that we, to whom the Incarnation of Christ, Thy Son, was made known by the message of an angel, may by His Passion and Cross be brought to the glory of His Resurrection, through the same Christ our Lord. Amen.
+      </blockquote>
+      <p><strong>Latin:</strong></p>
+      <blockquote>
+        Angelus Domini nuntiavit Mariae: Et concepit de Spiritu Sancto.  
+        Ave Maria, gratia plena, Dominus tecum; benedicta tu in mulieribus, et benedictus fructus ventris tui, Iesus. Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostrae. Amen.  
+        Ecce ancilla Domini: Fiat mihi secundum verbum tuum.  
+        Ave Maria…  
+        Et Verbum caro factum est: Et habitavit in nobis.  
+        Ave Maria…  
+        Ora pro nobis, sancta Dei Genitrix, ut digni efficiamur promissionibus Christi.  
+        Oremus: Gratiam tuam, quaesumus, Domine, mentibus nostris infunde; ut qui, angelica nuntiatione Christi Filii tui incarnationem cognovimus, per passionem ejus et crucem ad resurrectionis gloriam perducamur, per eundem Christum Dominum nostrum. Amen.
+      </blockquote>
+    </div>
+
+    <!-- Grace Before and After Meals -->
+    <div class="sub-block grace-meals section-container">
+      <h3>Grace Before Meals (English / Latin)</h3>
+      <p><strong>English:</strong></p>
+      <blockquote>
+        Bless us, O Lord, and these Thy gifts, which we are about to receive from Thy bounty, through Christ our Lord. Amen.
+      </blockquote>
+      <p><strong>Latin:</strong></p>
+      <blockquote>
+        Benedica, Domine, nos et haec tua dona, quae de tua largitate sumus sumpturi, per Christum Dominum nostrum. Amen.
+      </blockquote>
+
+      <h3>Grace After Meals (English / Latin)</h3>
+      <p><strong>English:</strong></p>
+      <blockquote>
+        We give Thee thanks, Almighty God, for all Thy benefits, who livest and reignest forever. Amen.
+      </blockquote>
+      <p><strong>Latin:</strong></p>
+      <blockquote>
+        Agimus tibi gratias, omnipotens Deus, pro omnibus beneficiis tuis, qui vivis et regnas in saecula saeculorum. Amen.
+      </blockquote>
+    </div>
+
+    <!-- Act of Contrition -->
+    <div class="sub-block act-of-contrition section-container">
+      <h3>Act of Contrition (English / Latin)</h3>
+      <p><strong>English:</strong></p>
+      <blockquote>
+        O my God, I am heartily sorry for having offended Thee, and I detest all my sins because of Thy just punishments, but most of all because they
+
+
+
+      <!--second section-->
+
+      <section id="rosary-prayer" class="catholic-prayers-section section-container">
+
+  <header class="section-header section-container">
+    <h1>The Holy Rosary</h1>
+  </header>
+
+  <div class="section-block rosary-introduction section-container">
+    <p>
+      The Rosary is a meditative prayer that reflects on the life, death, resurrection, and glory of Jesus Christ through the intercession of the Blessed Virgin Mary. It combines vocal prayer with meditation on the Mysteries. Praying the Rosary daily is a powerful way to grow closer to Christ.
+    </p>
+    <blockquote class="scripture-quote">
+      <p>
+        “Mary treasured all these things and pondered them in her heart.”
+      </p>
+      <cite>— Luke 2:19</cite>
+    </blockquote>
+  </div>
+
+  <!-- Step-by-Step Rosary Instructions -->
+  <div class="section-block rosary-instructions section-container">
+    <h2>How to Pray the Rosary</h2>
+    <ol>
+      <li>
+        <strong>Begin with the Sign of the Cross:</strong>  
+        <p>In English: In the name of the Father, and of the Son, and of the Holy Spirit. Amen.</p>
+        <p>Latin: In nomine Patris, et Filii, et Spiritus Sancti. Amen.</p>
+      </li>
+      <li>
+        <strong>Apostles’ Creed:</strong> Recite the Apostles’ Creed on the crucifix.  
+        <p>English and Latin versions as listed above.</p>
+      </li>
+      <li>
+        <strong>Our Father:</strong> Pray one Our Father on the first large bead.  
+      </li>
+      <li>
+        <strong>Hail Marys:</strong> Pray three Hail Marys on the next three small beads, traditionally for Faith, Hope, and Charity.  
+      </li>
+      <li>
+        <strong>Glory Be:</strong> Pray one Glory Be after the three Hail Marys.  
+      </li>
+      <li>
+        <strong>Announce the first Mystery:</strong> Meditate on the Mystery while praying an Our Father on the next large bead.  
+      </li>
+      <li>
+        <strong>Pray ten Hail Marys:</strong> While meditating on the Mystery.  
+      </li>
+      <li>
+        <strong>Glory Be & Fatima Prayer (optional):</strong> Conclude each decade with Glory Be, then:  
+        <p>English: “O my Jesus, forgive us our sins, save us from the fires of hell, and lead all souls to Heaven, especially those in most need of Your mercy. Amen.”</p>
+        <p>Latin: “O Iesu, dimitte nobis peccata nostra, libera nos a pœnis inferni, et adduc animas omnes in caelum, praesertim eas quae tua misericordia maxime indigent. Amen.”</p>
+      </li>
+      <li>
+        <strong>Repeat for five decades:</strong> Each decade corresponds to a Mystery.  
+      </li>
+      <li>
+        <strong>Conclude:</strong> Pray the Hail Holy Queen and final prayers.  
+      </li>
+    </ol>
+  </div>
+
+  <!-- Mysteries by Day -->
+  <div class="section-block rosary-mysteries section-container">
+    <h2>Daily Mysteries</h2>
+    <p>The Rosary is divided into four sets of Mysteries. Each day is assigned a set to meditate upon:</p>
+
+    <!-- Monday & Saturday: Joyful -->
+    <div class="sub-block joyful-mysteries section-container">
+      <h3>Joyful Mysteries (Monday & Saturday)</h3>
+      <ol>
+        <li>The Annunciation: Gabriel announces to Mary that she will bear the Son of God. <em>(Luke 1:26–38)</em></li>
+        <li>The Visitation: Mary visits Elizabeth. <em>(Luke 1:39–56)</em></li>
+        <li>The Nativity: Jesus is born in Bethlehem. <em>(Luke 2:1–21)</em></li>
+        <li>The Presentation: Jesus is presented in the Temple. <em>(Luke 2:22–38)</em></li>
+        <li>The Finding in the Temple: Jesus is found in the Temple discussing with teachers. <em>(Luke 2:41–52)</em></li>
+      </ol>
+    </div>
+
+    <!-- Tuesday & Friday: Sorrowful -->
+    <div class="sub-block sorrowful-mysteries section-container">
+      <h3>Sorrowful Mysteries (Tuesday & Friday)</h3>
+      <ol>
+        <li>The Agony in the Garden: Jesus prays in Gethsemane. <em>(Matthew 26:36–46)</em></li>
+        <li>The Scourging at the Pillar: Jesus is whipped. <em>(John 19:1)</em></li>
+        <li>The Crowning with Thorns: Jesus is mocked. <em>(Matthew 27:29)</em></li>
+        <li>The Carrying of the Cross: Jesus carries His cross to Calvary. <em>(John 19:17)</em></li>
+        <li>The Crucifixion and Death: Jesus dies on the cross. <em>(Luke 23:33–46)</em></li>
+      </ol>
+    </div>
+
+    <!-- Wednesday & Sunday: Glorious -->
+    <div class="sub-block glorious-mysteries section-container">
+      <h3>Glorious Mysteries (Wednesday & Sunday)</h3>
+      <ol>
+        <li>The Resurrection: Jesus rises from the dead. <em>(Luke 24:1–12)</em></li>
+        <li>The Ascension: Jesus ascends into Heaven. <em>(Acts 1:9–11)</em></li>
+        <li>The Descent of the Holy Spirit: Pentecost. <em>(Acts 2:1–4)</em></li>
+        <li>The Assumption of Mary: Mary is taken into Heaven. <em>(Revelation 12:1)</em></li>
+        <li>The Coronation of Mary: Mary crowned as Queen of Heaven. <em>(Revelation 12:1–2)</em></li>
+      </ol>
+    </div>
+
+    <!-- Thursday: Luminous -->
+    <div class="sub-block luminous-mysteries section-container">
+      <h3>Luminous Mysteries (Thursday)</h3>
+      <ol>
+        <li>The Baptism of Jesus in the Jordan. <em>(Matthew 3:13–17)</em></li>
+        <li>The Wedding at Cana. <em>(John 2:1–11)</em></li>
+        <li>Proclamation of the Kingdom of God. <em>(Mark 1:14–15)</em></li>
+        <li>The Transfiguration. <em>(Matthew 17:1–9)</em></li>
+        <li>The Institution of the Eucharist. <em>(Luke 22:19–20)</em></li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- Hail Holy Queen -->
+  <div class="section-block hail-holy-queen section-container">
+    <h2>Hail Holy Queen (Salve Regina)</h2>
+    <p>
+      Pray this at the end of the Rosary:
+    </p>
+    <p><strong>English:</strong></p>
+    <blockquote>
+      Hail, Holy Queen, Mother of Mercy, our life, our sweetness, and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn, then, most gracious advocate, thine eyes of mercy toward us; and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary. Amen.
+    </blockquote>
+    <p><strong>Latin:</strong></p>
+    <blockquote>
+      Salve, Regina, mater misericordiae; vita, dulcedo, et spes nostra, salve. Ad te clamamus exsules filii Evae. Ad te suspiramus, gementes et flentes in hac lacrimarum valle. Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende. O clemens, o pia, o dulcis Virgo Maria. Amen.
+    </blockquote>
+  </div>
+
+  <!-- Conclusion -->
+  <div class="section-block rosary-conclusion section-container">
+    <p>
+      Praying the Rosary daily strengthens your faith, unites you with Mary’s intercession, and helps you meditate on the life of Christ. Begin slowly, meditate deeply, and let the Mysteries guide your heart closer to God.
+    </p>
+    <blockquote class="scripture-quote section-container">
+      <p>
+        “And Mary said, ‘My soul magnifies the Lord, and my spirit rejoices in God my Savior.’”
+      </p>
+      <cite>— Luke 1:46–47</cite>
+    </blockquote>
+  </div>
+
+</section>
+
+<!--third section-->
+
+<!-- Section: Spiritual Warfare and Demons -->
+<div class="section-block spiritual-warfare section-container">
+  <h2>Spiritual Warfare and the Reality of Demons</h2>
+  
+  <p>
+    The Catholic Church teaches that there is a spiritual reality beyond what we can see. This includes angels, who serve God, and demons, who freely rejected God and seek to oppose His plan.
+  </p>
+
+  <h3>Reality of Demons</h3>
+  <p>
+    Demons are real beings, fallen angels, who do not have God’s grace. They can tempt humans and oppose God’s work, but they **cannot force anyone to sin**. As the Catechism of the Catholic Church states:
+  </p>
+  <blockquote>
+    "The existence of the devil and his influence in the world is a mystery of faith. Scripture witnesses to the reality of Satan and his action."  
+    — <em>CCC 395</em>
+  </blockquote>
+
+  <p>
+    The Church emphasizes that Christ has already triumphed over Satan through His Passion, Death, and Resurrection. Christians are called to resist evil through faith, prayer, and the sacraments:
+  </p>
+  <ul>
+    <li><strong>Scripture:</strong> "Resist the devil, and he will flee from you." (James 4:7)</li>
+    <li><strong>Authority of Christ:</strong> "Behold, I have given you authority to tread on serpents and scorpions, and over all the power of the enemy." (Luke 10:19)</li>
+    <li><strong>Protection:</strong> God’s angels are sent to guard the faithful (Psalm 91:11).</li>
+  </ul>
+
+  <h3>Spiritual Warfare</h3>
+  <p>
+    Spiritual warfare is the daily struggle to live according to God’s will and resist temptation and evil. It is fought primarily through:
+  </p>
+  <ul>
+    <li>Prayer and devotion (Rosary, Mass, Angelus)</li>
+    <li>Use of sacramentals (Holy Water, Crucifix, medals)</li>
+    <li>Participation in the sacraments, especially Confession and Eucharist</li>
+    <li>Living a virtuous life in love, charity, and obedience to God</li>
+  </ul>
+
+  <p>
+    The Church teaches that these practices are not magic, but channels of God’s grace. True protection comes from God alone, while demons can only act within the limits God allows.
+  </p>
+
+  <h3>Safe Pastoral Guidance</h3>
+  <p>
+    While demons and spiritual warfare are real, most Catholics will never encounter them in dramatic ways. The Church emphasizes:
+  </p>
+  <ul>
+    <li>Trust in God’s protection over fear of evil</li>
+    <li>Frequent prayer, sacraments, and devotion as a means to spiritual strength</li>
+    <li>Avoid superstition or attempts to manipulate spiritual forces</li>
+    <li>Seek guidance from a priest for serious spiritual struggles</li>
+  </ul>
+
+  <p>
+    By understanding spiritual warfare in this way, Catholics grow in vigilance, prayer, and faith without anxiety or obsession with the unseen.
+  </p>
+</div>
+
+
+<!--fourth section-->
+
+    <!-- Section: Prayers of Protection -->
+<div class="section-block prayers-protection section-container">
+  <h2>Prayers of Protection</h2>
+  <p>
+    These prayers ask for God’s protection, the intercession of angels, and strength against temptation or evil. They are safe for daily use by anyone.
+  </p>
+
+  <!-- St. Michael the Archangel -->
+  <div class="sub-block st-michael-prayer section-container">
+    <h3>St. Michael the Archangel (Sancte Michael Archangele)</h3>
+    <p>
+      Often prayed for protection against evil, temptation, and spiritual attacks.
+    </p>
+    <p><strong>English:</strong></p>
+    <blockquote>
+      Saint Michael the Archangel, defend us in battle. Be our protection against the wickedness and snares of the devil. May God rebuke him, we humbly pray, and do thou, O Prince of the Heavenly Host, by the power of God, cast into hell Satan and all the evil spirits who wander through the world seeking the ruin of souls. Amen.
+    </blockquote>
+    <p><strong>Latin:</strong></p>
+    <blockquote>
+      Sancte Michael Archangele, defende nos in proelio. Contra nequitiam et insidias diaboli esto praesidium. Imperet illi Deus, supplices deprecamur; tuque, Princeps militiae caelestis, Satanam aliosque spiritus malignos, qui ad perditionem animarum in mundo vagantur, in infernum detrude, in virtute Dei. Amen.
+    </blockquote>
+  </div>
+
+  <!-- Prayer for Protection from Evil -->
+  <div class="sub-block general-protection-prayer section-container">
+    <h3>Prayer for Protection from Evil (English / Latin)</h3>
+    <p>
+      A safe prayer to ask God to protect you and your loved ones.
+    </p>
+    <p><strong>English:</strong></p>
+    <blockquote>
+      Lord Jesus Christ, Son of the living God, I entrust myself, my family, and all I hold dear into Your loving care. Protect us from all harm, guide us in Your truth, and strengthen our faith against temptation and evil. Amen.
+    </blockquote>
+    <p><strong>Latin:</strong></p>
+    <blockquote>
+      Domine Iesu Christe, Fili Dei vivi, me et familiam meam, et omnia quae mihi cara sunt, in tuam pietatem commendo. Protege nos ab omni malo, dirige nos in veritate tua, et conforta fidem nostram adversus tentationem et malitiam. Amen.
+    </blockquote>
+  </div>
+
+  <!-- Guardian Angel Prayer -->
+  <div class="sub-block guardian-angel-prayer section-container">
+    <h3>Guardian Angel Prayer (English / Latin)</h3>
+    <p>
+      Invokes the protection and guidance of your Guardian Angel.
+    </p>
+    <p><strong>English:</strong></p>
+    <blockquote>
+      Angel of God, my guardian dear, to whom God’s love commits me here, ever this day be at my side, to light and guard, to rule and guide. Amen.
+    </blockquote>
+    <p><strong>Latin:</strong></p>
+    <blockquote>
+      Angelus Dei, custos meus, cuius illustrare, custodire, regere et gubernare Deus deprecatum me commisit, me hodie et semper, a te custodi, rege, et gubernare digneris. Amen.
+    </blockquote>
+  </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+        </main>
+
+        <footer>
+
+        </footer>
+
+        </body>

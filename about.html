@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charet="UTF-8" />
+        <meta http-equiv="x-UA-Compatible" content="IE-edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Catholic Church Website Resources</title>
+
+        <!--Link to external CSS-->
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="stylesheet" href="about.css" />
+        <link rel="stylesheet" href="about-media-query.css" />
+        <link rel="stylesheet" href="mass-confession.css" />
+
+        <!--Favicon-->
+        <link rel="icon" href="favicon.ico" />
+        <!--Js LINKS-->
+        <script src="hamburger-nav.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav class="desktop-nav">
+                 <div class="logo">
+                    <img src="./assets/catholiclogo.png" alt="">
+                 </div>
+                <ul class="desktop-nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catholic-teaching.html">Catholic Teaching</a></li>
+                    <li><a href="marian-apparitions.html">Marian Apparitions</a></li>
+                    <li><a href="eucharistic-miracles.html">Eucharistic Miracles</a></li>
+                    <li><a href="apologetics.html">Apologetics</a></li>
+                    <li><a href="church-history.html">Church History</a></li>
+                    <li><a href="prayers-and-devotion.html">Prayers & Devotions</a></li>
+                    <li class="dropdown">
+                      <a>Resources</a>
+                        <ul class="dropdown-menu">
+                         <li><a href="mass-confession.html">Mass & Confession</a></li>
+                          <li><a href="rcia.html">How to Become Catholic (RCIA)</a></li>
+                         <li><a href="sources-church-docs.html">Sources & Church Documents</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html" class="active">About / Disclaimer</a></li>
+                </ul>
+            </nav>
+
+
+ <nav id="hamburger-nav">
+                <div class="hamburger-container">
+                    <div class="hamburger-menu">
+                        <div class="hamburger-logo">
+                            <img src="assets/catholiclogo.png" alt="Company Website Logo">
+                        </div>
+                        <div class="hamburger-icon" onclick="toggleMenu()">
+                            <span></span>
+                            <span></span>
+                            <span class="short-span"></span>
+                        </div>
+                        <div class="hamburger-menu-links">
+                           
+                <ul>
+                    <li><a href="index.html" onclick="toggleMenu()" class="active">Home</a></li>
+                    <li><a href="catholic-teaching.html" onclick="toggleMenu()">Catholic Teaching</a></li>
+                    <li><a href="marian-apparitions.html" onclick="toggleMenu()">Marian Apparitions</a></li>
+                    <li><a href="eucharistic-miracles.html" onclick="toggleMenu()">Eucharistic Miracles</a></li>
+                    <li><a href="apologetics.html" onclick="toggleMenu()">Apologetics</a></li>
+                    <li><a href="church-history.html" onclick="toggleMenu()">Church History</a></li>
+                    <li><a href="prayers-and-devotion.html" onclick="toggleMenu()">Prayers & Devotions</a></li>
+                    <li class="hamburger-dropdown">
+                        <a href="javascript:void(0)" onclick="toggleSubmenu(this)">Resources</a>
+                            <ul class="hamburger-dropdown-menu">
+                                <li><a href="mass-confession.html" onclick="toggleMenu()">Mass & Confession</a></li>
+                                <li><a href="rcia.html" onclick="toggleMenu()">How to Become Catholic (RCIA)</a></li>
+                                <li><a href="sources-church-docs.html" onclick="toggleMenu()">Sources & Church Documents</a></li>
+                            </ul>
+                    </li>
+                    <li><a href="about.html" onclick="toggleMenu()">About / Disclaimer</a></li>
+                </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+
+        </header>
+        <main>
+
+            <div class="main-sub-container">
+            <h2>About the Author</h2>
+                <h3>Carl Yves John Alvarez</h3>
+            <p>My name is Carl Yves John Alvarez, and this website is my humble offering to Our Lord Jesus Christ, His Blessed Mother, and the Holy Catholic Church. I am not a theologian or a scholar—just a simple believer who has experienced the powerful love, protection, and guidance of God throughout my life.
+            The Blessed Virgin Mary has always held a special place in my heart. Her maternal care has been a source of comfort for me in moments of fear, uncertainty, and difficulty. As my devotion to her grew, so did my desire to draw closer to her Son, Jesus Christ, especially through the Holy Eucharist and the prayers of the Rosary.
+            In gratitude for Mary’s loving intercession, I have entrusted my daughter, Carmella Celeste, to her maternal care. With a heart full of faith, I have consecrated her to the Blessed Virgin Mary, asking Our Lady to guide her, protect her, and lead her always toward Jesus.
+            </p>
+            
+
+           <h3>Mission of This Website</h3>
+            <p>This website exists to honor Jesus Christ, to spread devotion to 
+                the Blessed Virgin Mary, and to help others discover the beauty 
+                and truth of the Catholic faith. My hope is that it serves as a 
+                small instrument to draw souls closer to God and deepen their love 
+                for His Church.
+            </p>
+
+
+            <h3>My Beliefs</h3>
+        <p>
+        * Jesus Christ is true God and true man.
+        * The Eucharist is the Real Presence of Christ’s Body, Blood, Soul, and Divinity.
+        * Mary is our Mother and intercedes for us.
+        * The Catholic Church is the One, Holy, Catholic, and Apostolic Church founded by Christ.
+        </p>
+
+        <h3>Dedication</h3>
+        <p>
+        I dedicate this website to the Sacred Heart of Jesus, the Immaculate Heart of Mary,
+         and the Holy Catholic Church. May everything here be offered in love, prayer, and 
+         devotion.
+        </p>
+
+
+        <h3>Invitation to the Reader</h3>
+        <p>
+            I invite you to explore the pages dedicated to Mary’s apparitions, Eucharistic miracles, Catholic teachings, and prayers. My prayer is that these resources inspire, uplift, and guide you closer to Jesus and His Mother.
+            “Behold, your Mother.” – John 19:27“My soul magnifies the Lord.” – Luke 1:46
+        </p>
+
+
+        <section>
+            <h2>Disclaimer</h2>
+            <p>
+            This website is a personal project created to share the Catholic faith, devotion to the Blessed Virgin Mary, and information about approved Marian apparitions and Eucharistic miracles. The author is a layperson and not a theologian, priest, or official representative of the Catholic Church.
+            The content is provided for educational and devotional purposes only. It is based on publicly available Church documents, Church-approved apparitions, and recognized resources. This site does not replace the guidance of the Church, a priest, or official Catholic teaching. Readers are encouraged to consult the Catechism of the Catholic Church, the Magisterium, and their local parish for questions about doctrine, sacraments, or spiritual guidance.
+            All efforts have been made to ensure accuracy, but the author assumes no responsibility for errors, omissions, or personal interpretations.
+            May everything shared here be offered to the glory of God and in devotion to His Blessed Mother.
+            </p>
+        </section>
+
+        </div>
+        </main>
+    </body>
+
+    <footer>
+
+    </footer>
+</html>

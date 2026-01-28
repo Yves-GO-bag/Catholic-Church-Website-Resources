@@ -1,0 +1,40 @@
+.church-card {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+
+.interactive-search {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 5rem;
+}
+
+.interactive-search-container h1 {
+  text-align: center;
+}
+
+.interactive-search-container {
+  width: 65%;
+}
+
+.filters  {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+button {
+  
+  padding: 7px 30px;
+  width: fit-content;
+  border-radius: 100px;
+}
+
+#city, #day, #type {
+  padding: 5px 5px;
+  border-radius: 100px;
+  margin: 5px;
+}

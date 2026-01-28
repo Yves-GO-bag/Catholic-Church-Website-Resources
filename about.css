@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ecd3b5;
+    color: 222222;
+}
+
+main {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-sub-container {
+    width: 60%;
+}
+
+main h2 {
+    line-height: 4rem;
+    text-align: center;
+    color: #7A1E1E;
+}
+
+main h3 {
+    line-height: 4rem;
+    color: #7A1E1E;
+}
+
+main p {
+    line-height: 1.3rem;
+    color: #3b2f2f;
+
+}
+
+section p {
+    color: #3b2f2f;
+
+}
+
+/*DROPDOWN MENU*/
+
+.hamburger-dropdown-menu {
+  display: none;
+  padding-left: 1rem;
+}
+
+.hamburger-dropdown-menu.show {
+  display: block;
+}

@@ -1,0 +1,104 @@
+/* ===== Max-Width Only Breakpoints ===== */
+
+/* Large Desktops down to 1200px */
+@media (max-width: 1200px) {
+
+    /*DESKTOP NAVIGATION*/
+
+      .desktop-nav {
+        height: fit-content;
+        padding: 1rem;
+      }
+
+      .desktop-nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 1rem;
+    }
+    
+    .main-sub-section {
+        width: 80%;
+    }
+
+    ul {
+        padding-left: 2rem;
+    }
+
+
+    /*Main Section*/
+
+}
+
+/* Desktops & Tablets down to 992px */
+@media (max-width: 992px) {
+
+    /*Main Section*/
+
+   
+    .main-sub-section {
+        width: 85%;
+        padding: 1rem 2rem;
+    }
+
+    .main-container h1 {
+        font-size: 1.5rem;
+    } 
+
+    .main-sub-section h2 {
+        font-size: 1.3rem;
+    }
+  
+}
+
+/* Tablets down to 768px */
+@media (max-width: 768px) {
+    
+    /*Main Section*/
+
+    .main-container h1 {
+        font-size: 1.2rem;
+    }
+     
+    .main-sub-section ul li {
+        font-size: 0.9rem;
+    }
+
+
+
+
+}
+
+/* Large Phones down to 576px */
+@media (max-width: 576px) {
+
+      /*Main Section*/
+
+    
+    .main-sub-section {
+        width: 95%;
+        padding: 1rem 1.5rem;
+    }
+
+}
+
+/* Small Phones down to 480px */
+@media (max-width: 480px) {
+
+    .main-container {
+        padding: 1.5rem 0.5rem;
+    }
+
+    .main-container h1 {
+        font-size: 1.1rem;
+    }
+
+    .main-sub-section,
+    .main-sub-section h2 {
+        width: 100%;
+        padding: 1rem;
+        font-size: 1.1rem;
+    }
+
+
+    
+}
